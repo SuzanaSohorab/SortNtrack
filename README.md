@@ -4,7 +4,7 @@ Much household waste in Dhaka is not sorted. SortNTrack helps residents identify
 book and pay for a recyclable pickup, and follow it until a collector completes it.
 
 ## Roles
-Resident, Collector, Admin
+Resident, Collector, Admin. Resident or Collector is chosen at sign up. Only an admin can make another admin.
 
 ## Features
 Email and Google login, AI waste classifier, sorting guide, service search, filter, sort and pagination,
@@ -32,3 +32,4 @@ In an `httpOnly` cookie set by the API. Next.js forwards `/api` to the API, so t
 
 ## Design decision
 The frontend guard on `/dashboard` is only for user experience. Every permission is checked again on the server.
+"# Web-sortNtrack" 
